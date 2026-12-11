@@ -6,6 +6,7 @@ import AnimatedBackground from "./components/Background";
 import Navbar from "./components/Navbar";
 import Portofolio from "./Pages/Portofolio";
 import ContactPage from "./Pages/Contact";
+import Services from "./Pages/Services";
 
 const LandingPage = () => {
   return (
@@ -17,6 +18,7 @@ const LandingPage = () => {
         <About />
         <Experience />
         <Portofolio />
+        <Services />
         <ContactPage />
       </main>
     </div>

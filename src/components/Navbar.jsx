@@ -7,6 +7,7 @@ const NAV_ITEMS = [
   { href: "#Experience", label: "Experience" },
   { href: "#Portofolio", label: "Portfolio" },
   { href: "#Contact", label: "Contact" },
+  { href: "#services", label: "Services ↗" },
 ];
 
 const Navbar = () => {

@@ -71,9 +71,37 @@ const ContactPage = () => {
           </div>
         </div>
 
-        <footer className="mt-16 pt-6 border-t border-[#D8CFC2] flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#685E54]">
-          <span>© 2026 Ferdinanta Ginting</span>
-          <span>Medan, Sumatera Utara</span>
+        <footer className="mt-16 pt-6 border-t border-[#D8CFC2] space-y-5 text-xs text-[#685E54]">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6">
+            <span className="font-medium text-[#1F1B18]">
+              Rekrutmen Kerja
+            </span>
+            <a
+              href="mailto:ferdinantag8@gmail.com"
+              className="hover:text-[#7D5A3C] transition-colors"
+            >
+              Hubungi via email
+            </a>
+            <span
+              className="hidden sm:block h-4 border-l border-[#D8CFC2]"
+              aria-hidden="true"
+            />
+            <span className="font-medium text-[#1F1B18]">
+              Konsultasi Proyek / Jasa Freelance (Nexora)
+            </span>
+            <a
+              href="https://nexora-steel-phi.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#7D5A3C] transition-colors"
+            >
+              Konsultasi di Nexora ↗
+            </a>
+          </div>
+          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+            <span>© 2026 Ferdinanta Ginting</span>
+            <span>Medan, Sumatera Utara</span>
+          </div>
         </footer>
       </div>
     </section>
